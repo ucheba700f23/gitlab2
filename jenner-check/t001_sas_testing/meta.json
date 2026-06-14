@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_sas_testing",
+  "source_file": "SAS_Testing.sas",
+  "source_blob_sha": "2bb5793ec4a2c71e52eb937e82ede35bc4799ca8",
+  "source_commit": "5bde2a79f192a9460d3789b1ff06b51f0841c42c",
+  "tier": "real_data",
+  "notes": "SAS_Testing.sas verbatim — an environment check (empty DATA _null_ step plus PROC SETINIT). The DATA step runs clean; PROC SETINIT (site/license display) returns an informational note. No edits applied beyond the standard options obs=100 autoexec."
+}

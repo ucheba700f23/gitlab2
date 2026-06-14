@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_customer_count",
+  "source_file": "Customer_Count.sql",
+  "source_blob_sha": "8b1d32013830850406aa8f90d43e0c14faa6926a",
+  "source_commit": "5bde2a79f192a9460d3789b1ff06b51f0841c42c",
+  "tier": "real_data",
+  "notes": "Customer_Count.sql (count customers grouped by GENDER) run as PROC SQL. The repo references an external 'customers' table; a 12-row in-memory sample is built in the autoexec to supply the GENDER column the query groups on. The query logic, table name, and grouping column are taken from the repo file."
+}
